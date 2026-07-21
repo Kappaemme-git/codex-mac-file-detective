@@ -1,0 +1,3 @@
+Customer onboarding wireframe
+
+The first screen uses a blue checklist and a compact progress indicator.

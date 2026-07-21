@@ -1,0 +1,43 @@
+{
+  "name": "codex-mac-file-detective",
+  "version": "0.1.0",
+  "description": "A privacy-first Codex skill that finds forgotten Mac files from vague natural-language clues.",
+  "license": "MIT",
+  "author": "Francesco Mistero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/codex-mac-file-detective.git"
+  },
+  "homepage": "https://github.com/Kappaemme-git/codex-mac-file-detective#readme",
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/codex-mac-file-detective/issues"
+  },
+  "bin": {
+    "codex-mac-file-detective": "scripts/install.js"
+  },
+  "files": [
+    "mac-file-detective",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "macos",
+    "spotlight",
+    "file-search",
+    "local-search",
+    "productivity"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

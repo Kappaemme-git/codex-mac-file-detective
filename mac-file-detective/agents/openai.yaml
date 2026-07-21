@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mac File Detective"
+  short_description: "Find forgotten Mac files from vague clues"
+  default_prompt: "Use $mac-file-detective to find a file on my Mac from the clues I remember without modifying anything."
